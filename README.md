@@ -19,3 +19,8 @@ Ai was used for coding assistance, debugging, and organizing the Python code. I 
 •	The estimated price should only be used as a guide while meeting with buyers.
 •	Look over one season and compare the reviewed listing for one season with the ones that were not reviewed.
 •	If there is less time to review, review only the highest risk listing.
+
+**Reproducibility**
+Data: Northbridge_Home_Listings_Synthetic.csv was used and this was given as part of the exam.
+Tools: Python was used with pandas, NumPy, scikit-learn and Matplotlib
+Outputs: Graphs, Diagrams, and comparison tables.
